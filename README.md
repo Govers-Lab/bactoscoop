@@ -5,6 +5,8 @@
 **BactoScoop enables reproducible high-throughput image-based profiling of individual bacterial cells.** It takes multichannel microscopy images from individual fields through segmentation, cell mesh construction, optional SVM curation, object detection, and feature extraction. The result is a per-cell table that connects morphology with membrane, nucleoid, and other fluorescence measurements. Cells can also be filtered using those measurements afterwards. Saved masks, meshes, and feature tables make an analysis easier to review and repeat.
 [**Read the documentation**](https://govers-lab.github.io/bactoscoop/) · [Three-channel walkthrough](https://govers-lab.github.io/bactoscoop/examples/three-channel.html) · [Five-channel walkthrough](https://govers-lab.github.io/bactoscoop/examples/five-channel.html)
 
+Please cite our preprint if you use BactoScoop in your research (https://doi.org/10.64898/2026.11.13.766414). Thank you for supporting our work!
+
 ## Install BactoScoop
 
 BactoScoop requires **Python 3.10**. Choose either Conda or uv; both install the same package and its dependencies. The segmentation stack includes Omnipose 1.0.6, NumPy below 2, and `tifffile>=2024.2.12,<2025.2.18` for compatible mask saving.
